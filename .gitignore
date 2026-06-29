@@ -1,0 +1,29 @@
+# Data & database (large files)
+data/raw/
+data/processed/
+
+# SEC filings (large downloads, rebuilt by notebook 02)
+sec-edgar-filings/
+
+# Trained models (rebuilt by notebook 04)
+models/
+
+# MLflow experiment logs
+mlruns/
+
+# Environment secrets - never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
